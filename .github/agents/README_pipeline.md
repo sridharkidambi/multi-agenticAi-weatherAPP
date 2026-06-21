@@ -151,7 +151,7 @@ Enter your city:  Chennai
   👋  Hello, Arjun!
 ==================================================
 
-📅  Quote of the Day (June 20, 2025):
+📅  Quote of the Day (June 20, 2025) :
 
   "The journey of a thousand miles begins with one step."
       — Lao Tzu
