@@ -31,7 +31,7 @@ pip install anthropic python-dotenv
 Ensure `.env` exists in the project root:
 
 ```env
-ANTHROPIC_API_KEY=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
+ANTHROPIC_API_KEY=
 ```
 
 ---
